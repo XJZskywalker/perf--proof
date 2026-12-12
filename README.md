@@ -22,7 +22,7 @@ The last row is in the table on purpose. When the answer is 1.6×, the skill say
 ## Install
 
 ```bash
-git clone https://github.com/XJZskywalker/perf-proof.git
+git clone https://github.com/XJZskywalker/perf--proof.git
 mkdir -p ~/.workbuddy/skills
 cp -r perf-proof ~/.workbuddy/skills/perf-proof
 ```
